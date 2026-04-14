@@ -2,7 +2,7 @@ import "./Contact.css";
 
 export default function Contact() {
 
-  const whatsappNumber = "919751478600";
+  const whatsappNumber = "919952755033";
 
   const message =
     "Hello DK Photography, I'm interested in your services. Can we discuss further?";
@@ -67,7 +67,7 @@ export default function Contact() {
 
               >
 
-                dkphotography@gmail.com
+                7shadesphotography@gmail.com
 
               </a>
 
@@ -80,7 +80,7 @@ export default function Contact() {
 
               >
 
-                +91 97514 78600
+                +91 9952755033
 
               </a>
 
@@ -288,7 +288,7 @@ export default function Contact() {
 
             <p className="copyright-text">
 
-              © 2026 DK Photography — Signature Collective
+              © 2026 7Shades Photography — Signature Collective
 
             </p>
 

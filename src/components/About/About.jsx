@@ -7,7 +7,7 @@ export default function About() {
         
         {/* Left Side: Brand Philosophy */}
         <div className="about-header">
-          <span className="about-tag">Est. 2018 — The Dhilip Kumar Signature</span>
+          <span className="about-tag">Est. 2018 — The 7 Shades Signature</span>
           <h2 className="about-main-title">
             Where <span className="accent-italic">Artistry</span> meets <br />
             your <span className="accent-italic">Authenticity</span>.
@@ -45,7 +45,7 @@ export default function About() {
           <div className="about-footer">
             <div className="signature-line"></div>
             <div className="footer-meta">
-              <span className="signature-text">DK Photography</span>
+              <span className="signature-text">7 Shades Photography</span>
               <p className="loc-text">Trichy • Madurai • Chennai</p>
             </div>
           </div>
